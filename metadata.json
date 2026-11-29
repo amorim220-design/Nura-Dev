@@ -1,0 +1,6 @@
+{
+  "name": "NURA DEV",
+  "description": "Central inteligente de desenvolvimento de software coordenada por múltiplos agentes de IA. Uma inteligência. Uma equipe. Infinitas possibilidades.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
